@@ -1,5 +1,5 @@
 <?php
-const TIMEOUT = 900; // 15 minit, dalam saat | 15 minutes, in seconds
+const TIMEOUT = 900; // 10 saat | 10 seconds
 date_default_timezone_set('Asia/Kuala_Lumpur');
 
 // Kuki sesi yang selamat | A secure session cookie
